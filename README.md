@@ -18,3 +18,5 @@
 #### 维护与发布约定
 
 各仓库均包含 `AGENTS.md`、`ROADMAP.md`、`BACKLOG.md`、`CHANGELOG.md`、`RELEASE.md` 与 `docs/decisions/` 架构决策记录，按两周一个发布窗口分优先级维护：日常高频迭代 `ContextFlow` 与 `SubFlow`，重点保障 `Cure` 的本地与跨设备数据一致性，其余工具按实际使用需求做稳定性维护；当期没有值得用户升级的改动时直接跳过发布窗口。
+
+所有项目的通用开发红线、历史踩坑反倒退守则与新一代大模型接手升级协议，统一整理在 **[ENGINEERING_CONSTITUTION.md](./ENGINEERING_CONSTITUTION.md)**。
