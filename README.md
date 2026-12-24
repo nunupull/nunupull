@@ -1,22 +1,30 @@
-### 个人开源项目
+### Local-First Open-Source Tools | 个人开源工具
+
+Building focused, local-first desktop apps and browser extensions for foreign-language reading, video lectures, literature synthesis, long-form writing, and headphone acoustics. All tools keep primary data on your own machine and connect directly to your own API key (BYOK) or local models with no accounts, relay servers, or paywalls.
 
 平时主要围绕外文阅读、音视频学习、文献整理与长文写作做一些自己日常在用的桌面软件和浏览器扩展。所有工具默认在本地保存数据，涉及模型或语音识别调用的部分均直接连接用户自己的 API Key 或本机模型，不设中间转发服务。
 
-#### 阅读、视听与写作工具
+---
 
-| 场景 | 项目 | 说明 | 预构建下载 |
+#### Research, Reading & Writing Workflow | 阅读、视听与写作工具链
+
+Four single-purpose tools linked through open plain-text formats (`.md`, `.tsv`, `.srt`, `.pdf`, `.canvas`):
+
+| Stage / 场景 | Project / 项目 | Overview / 说明 | Preview & Releases |
 | --- | --- | --- | --- |
-| 阅读外文网页 | [ContextFlow](https://github.com/nunupull/contextflow) | 结合全文语境做双语对照翻译的 Chrome / Edge 扩展，保留数学公式与原有排版；支持单击查词、原词旁词义留痕与带原句出处的本地生词本。 | [Releases (v1.0.3)](https://github.com/nunupull/contextflow/releases) |
-| 观看外语视频 | [SubFlow](https://github.com/nunupull/subflow) | 专注于网页视频与本地音视频的双语字幕扩展，支持无字幕实时语音转写、碎轴字幕按句意重断句及浏览器本地音视频多格式字幕导出。 | [Releases (v1.0.3)](https://github.com/nunupull/subflow/releases) |
-| 离线精读与打印复习 | [foreign-press-pdf](https://github.com/nunupull/foreign-press-pdf) | 将网页中的英文长文转换为双语对照精读 PDF，附核心词汇解析、文章结构图与写作练习，适合平板批注或纸质精读。 | [Releases](https://github.com/nunupull/foreign-press-pdf/releases) |
-| 文献梳理与长文写作 | [Cure](https://github.com/nunupull/cure) | 本地优先的白板与长文同步写作桌面应用，内置本地 PDF 阅读摘录与网页剪藏，二维卡片排布与一维连续文稿基于同一份 SQLite 数据实时同步。 | [Releases (v0.1.1)](https://github.com/nunupull/cure/releases) |
+| Online Web Reading<br>阅读外文网页 | **[ContextFlow](https://github.com/nunupull/contextflow)** | Document-aware bilingual web translation for Chrome & Edge (BYOK, Prefix Cache), formula preservation, click-word contextual glosses & local IndexedDB wordbook.<br>结合全文语境做双语对照翻译的浏览器扩展，保留数学公式与原有排版，支持原位词义留痕与带原句出处的本地生词本。 | [Interactive Preview](https://nunupull.github.io/contextflow/) · [Releases (v1.0.3)](https://github.com/nunupull/contextflow/releases) |
+| Video & Lectures<br>观看外语视频 | **[SubFlow](https://github.com/nunupull/subflow)** | Live tab audio ASR for uncaptioned videos, semantic sentence merging for fragmented auto-captions & local media transcription (6 export formats).<br>专注网页视频与本地音视频的双语字幕扩展，支持无字幕实时语音转写、碎轴自动字幕按句意重断句及本地多格式导出。 | [Interactive Preview](https://nunupull.github.io/subflow/) · [Releases (v1.0.3)](https://github.com/nunupull/subflow/releases) |
+| Printable Handouts<br>离线精读打印 | **[Foreign Press PDF](https://github.com/nunupull/foreign-press-pdf)** | Converts English articles into printable two-pass LaTeX/Tectonic bilingual study-guide PDFs with page-aligned margin vocabulary, mind maps & sentence analysis.<br>将英文长文排成可打印批注的双语精读 PDF，含当页对齐词汇栏、结构图、写作练习与 Anki 导出。 | [Releases (v2.2.1)](https://github.com/nunupull/foreign-press-pdf/releases) |
+| Spatial Canvas & Writing<br>文献梳理与长文成稿 | **[Cure](https://github.com/nunupull/cure)** | Local-first spatial whiteboard synced live with continuous manuscripts on `node:sqlite` WAL & Yjs CRDT, paired with an offline-first mobile PWA and single-container Docker self-hosted sync server.<br>本地优先的二维白板与连续长文实时同步写作应用，内置本地 PDF 阅读与 WinRT OCR，附离线手机端与单容器自托管同步服。 | [Live Preview & Mobile PWA](https://nunupull.github.io/cure/) · [Releases (v0.2.0)](https://github.com/nunupull/cure/releases) |
 
-#### 音频与硬件工具
+#### Audio Engineering | 音频与声学工具
 
-- **[Meteor Studio](https://github.com/nunupull/meteor-studio)**：面向水月雨流星（Moondrop Meteor）与水解贰式：钛的参数均衡器调音、自动对齐响度的 A/B 听感盲测与 Equalizer APO 配置桌面工具（[Releases v1.0.1](https://github.com/nunupull/meteor-studio/releases)）。
+- **[Meteor Studio](https://github.com/nunupull/meteor-studio)** — 32-stage double-precision Web Audio parametric EQ, loudness-matched A/B, Elo & ABX blind-test studio, ear-canal resonance sweep, and verified Equalizer APO bridge for Moondrop Meteor & Moonriver 2:TI ([Launch Web Audio Studio](https://nunupull.github.io/meteor-studio/) · [Releases v1.0.1](https://github.com/nunupull/meteor-studio/releases)).<br>面向水月雨流星与水解贰式：钛的参数均衡器调音、自动对齐响度盲测与 Equalizer APO 全局配置工具。
 
-#### 维护与发布约定
+---
 
-各仓库均包含 `AGENTS.md`、`ROADMAP.md`、`BACKLOG.md`、`CHANGELOG.md`、`RELEASE.md` 与 `docs/decisions/` 架构决策记录，按两周一个发布窗口分优先级维护：日常高频迭代 `ContextFlow` 与 `SubFlow`，重点保障 `Cure` 的本地与跨设备数据一致性，其余工具按实际使用需求做稳定性维护；当期没有值得用户升级的改动时直接跳过发布窗口。
+#### Maintenance Rhythm & Engineering Constitution | 维护约定与工程规范
 
-所有项目的通用开发红线、历史踩坑反倒退守则与新一代大模型接手升级协议，统一整理在 **[ENGINEERING_CONSTITUTION.md](./ENGINEERING_CONSTITUTION.md)**。
+Each repository maintains `AGENTS.md`, `ROADMAP.md`, `BACKLOG.md`, `CHANGELOG.md`, `RELEASE.md`, `llms.txt`, and `docs/decisions/` architecture decision records, iterating on a disciplined bi-weekly candidate window—skipping releases cleanly whenever no real user-facing improvement warrants a bump.
+
+Shared engineering red lines, anti-bloat complexity ratchets, Chesterton's Fence regression rules, and cross-generation model handoff protocols are documented in **[ENGINEERING_CONSTITUTION.md](./ENGINEERING_CONSTITUTION.md)**.
